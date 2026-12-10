@@ -36,40 +36,45 @@ def apply_theme():
     ===================================== */
 
     [data-testid="stSidebar"] {
-        background: linear-gradient(
-            180deg,
-            #25283F 0%,
-            #343852 50%,
-            #202338 100%
-        ) !important;
+    background: linear-gradient(
+        180deg,
+        #25283F 0%,
+        #343852 50%,
+        #202338 100%
+    ) !important;
 
-        border-right: 1px solid #626B91;
-    }
+    border-right: 1px solid #626B91;
+}
 
-    [data-testid="stSidebar"] * {
-        color: white;
-    }
+[data-testid="stSidebar"] * {
+    color: white;
+    font-size: 14px;
+}
 
-    [data-testid="stSidebar"] .stPageLink a {
-        background: rgba(22, 32, 105, 0.65);
-        border-radius: 10px;
-        padding: 11px;
-        margin-bottom: 8px;
-        border: 1px solid transparent;
-        white-space: normal;
-        overflow-wrap: anywhere;
-    }
+/* Compact navigation items */
+[data-testid="stSidebar"] .stPageLink a {
+    background: rgba(22, 32, 105, 0.65);
+    border-radius: 10px;
+    padding: 8px 10px;
+    margin-bottom: 4px;
+    border: 1px solid transparent;
+    white-space: normal;
+    overflow-wrap: anywhere;
+    line-height: 1.3;
+    font-size: 14px !important;
+}
 
-    [data-testid="stSidebar"] .stPageLink a:hover {
-        background: linear-gradient(
-            90deg,
-            #59658F,
-            #424D76
-        ) !important;
+/* Hover effect */
+[data-testid="stSidebar"] .stPageLink a:hover {
+    background: linear-gradient(
+        90deg,
+        #59658F,
+        #424D76
+    ) !important;
 
-        border: 1px solid #A5B4FC;
-        border-radius: 10px;
-    }
+    border: 1px solid #A5B4FC;
+    border-radius: 10px;
+}
 
 
     /* =====================================

@@ -17,7 +17,7 @@ def show_sidebar_branding():
 
     /* Sidebar content spacing */
     [data-testid="stSidebar"] > div:first-child {
-        padding-top: 1.5rem;
+        padding-top: 0.8rem;
     }
 
     /* Branding header */
@@ -26,31 +26,32 @@ def show_sidebar_branding():
         white-space: pre;
         display: block;
         color: #42D6C5;
-        font-size: 25px;
+        font-size: 19px;
         font-weight: 800;
-        letter-spacing: 1.5px;
-        line-height: 1.8;
+        letter-spacing: 1px;
+        line-height: 1.5;
         text-align: center;
-        padding: 28px 12px;
-        margin: 8px 10px 22px 10px;
+        padding: 17px 8px;
+        margin: 5px 8px 12px 8px;
         background: linear-gradient(
             135deg,
             rgba(34, 66, 100, 0.65),
             rgba(17, 35, 57, 0.85)
         );
         border: 1px solid rgba(66, 214, 197, 0.35);
-        border-radius: 18px;
+        border-radius: 14px;
         box-shadow: 0 0 18px rgba(66, 214, 197, 0.10);
     }
 
     /* Sidebar navigation text */
     [data-testid="stSidebarNav"] a {
-        font-size: 18px !important;
+        font-size: 14px !important;
         font-weight: 600 !important;
         color: #DCE8F5 !important;
-        padding: 12px 14px !important;
-        border-radius: 10px !important;
-        margin: 5px 8px !important;
+        padding: 8px 10px !important;
+        border-radius: 9px !important;
+        margin: 3px 8px !important;
+        line-height: 1.3 !important;
         transition: all 0.25s ease-in-out;
     }
 
