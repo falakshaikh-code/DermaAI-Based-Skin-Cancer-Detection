@@ -12,8 +12,8 @@ show_sidebar_branding()
 
 # Fill these in with your own details
 PROJECT_NAME = "DermaAI – Skin AI Detection System"
-DEVELOPER = "Your Name"
-GUIDE = "Your Guide / Institution"
+DEVELOPER = "DermDetect"
+GUIDE = "Dr.Shrivatsa Perur"
 
 # =====================================================
 # 2. THEME
